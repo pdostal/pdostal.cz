@@ -3,7 +3,7 @@ baseURL = "https://pdostal.cz/"
 title = "Pavel's blog"
 lastChange = "2021"
 
-languageCode = "en"
+locale = "en"
 
 [author]
 Name = "Pavel Dostál"
@@ -11,16 +11,16 @@ Name = "Pavel Dostál"
 [languages]
   [languages.cs]
     title = "Můj blog"
-    languageName = "Česky"
+    label = "Česky"
     weight = 2
   [languages.en]
     title = "My blog"
-    languageName = "English"
+    label = "English"
     weight = 1
 
 [permalinks]
-	post = "/:year/:month/:day/:filename/"
-	page = "/:filename/"
+	post = "/:year/:month/:day/:contentbasename/"
+	page = "/:contentbasename/"
   "about" = "/bio"
 
 [outputs]

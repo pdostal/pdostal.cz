@@ -55,7 +55,7 @@ prettier --check .
 - **`.github/workflows/claude.yml`** — Claude Code responds to `@claude` mentions in issues/PRs
 - **`.github/workflows/claude-code-review.yml`** — Automated code review on PRs
 
-Hugo version pinned in CI: **v0.147.4**
+Hugo version pinned in CI: **v0.171.0**
 
 ## Content Guidelines
 
